@@ -59,8 +59,6 @@ I'm interested in learning, collaborating, and contributing to meaningful techno
 
 ⭐ *Building skills. Securing systems. Creating technology.*
 
-**BINICIPHER** | Think Secure. Build Smart.## 
-
 ---
 
 ## 🌐 Find Me on GitHub
