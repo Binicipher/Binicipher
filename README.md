@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="binicipher-banner.jpg" width="100%" alt="BINICIPHER Cybersecurity Banner">
+</p>
 # 👋 Hi, I'm Biniam Haile
 
 ### BINICIPHER | Cybersecurity Enthusiast & Software Developer
