@@ -14,29 +14,21 @@ My interests include cybersecurity, ethical hacking, software engineering, web d
 - 🌐 Exploring network security and advanced threat detection.
 - 📚 Improving my programming and software engineering skills.
 
-### 🛠️ Technical Skills
 
-**Programming Languages**
-- Python
-- Java
-- C++
-- C#
-- PHP
-- JavaScript
+## 🛠️ Technical Skills
 
-**Web Technologies**
-- HTML5
-- CSS3
-- JavaScript
-- PHP
+### Programming Languages
 
-**Tools & Technologies**
-- Git & GitHub
-- Visual Studio Code
-- Visual Studio
-- Kali Linux
-- XAMPP
-- Cisco Packet Tracer
+[![My Skills](https://skillicons.dev/icons?i=python,java,cpp,cs,php,js)](https://skillicons.dev)
+
+### Web Technologies
+
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,php)](https://skillicons.dev)
+
+### Tools & Platforms
+
+[![My Skills](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,linux)](https://skillicons.dev)
+
 
 ### 🚀 Featured Projects
 
